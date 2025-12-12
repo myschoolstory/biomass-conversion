@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biomass Conversion Technologies | Future Energy</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide:0.447.0/umd/lucide.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+        }
+
+        .card-glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .tech-active {
+            border-bottom: 4px solid #16a34a;
+            color: #16a34a;
+        }
+
+        @keyframes flow {
+            to { stroke-dashoffset: -20; }
+        }
+        .flow-line {
+            stroke-dasharray: 5;
+            animation: flow 1s linear infinite;
+        }
+
+        .hotspot:hover {
+            fill: #22c55e;
+            cursor: pointer;
+        }
+
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header & Hero -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <i data-lucide="leaf" class="text-green-600 w-8 h-8"></i>
+                <span class="text-xl font-bold text-slate-800">BioEnergy Tech</span>
+            </div>
+            <nav class="hidden md:flex gap-8">
+                <a href="#pathways" class="hover:text-green-600 transition">Pathways</a>
+                <a href="#matrix" class="hover:text-green-600 transition">Comparison</a>
+                <a href="#diagrams" class="hover:text-green-600 transition">Process Flows</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="py-20 gradient-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">
+                    Powering the Future with <span class="text-green-600">Biomass</span>
+                </h1>
+                <p class="text-xl text-slate-600 max-w-3xl mx-auto mb-10 leading-relaxed">
+                    Four primary conversion pathways transform organic matter into sustainable energy. From traditional combustion to advanced pyrolysis, explore the technologies shaping our carbon-neutral future.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#matrix" class="px-8 py-3 bg-green-600 text-white rounded-lg font-semibold hover:bg-green-700 transition shadow-lg">Compare Techs</a>
+                    <a href="#diagrams" class="px-8 py-3 bg-white text-green-600 border border-green-600 rounded-lg font-semibold hover:bg-green-50 transition shadow-sm">View Flows</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Primary Pathways Info -->
+        <section id="pathways" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold mb-4">Core Conversion Pathways</h2>
+                    <div class="w-20 h-1 bg-green-600 mx-auto"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Combustion -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition-all">
+                        <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="flame"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Combustion</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Directly combusted to convert water into steam, driving turbines. Accounts for 88.3% of biomass power generation.
+                        </p>
+                        <div class="text-xs font-semibold text-orange-700 bg-orange-50 px-2 py-1 rounded inline-block">88.3% Market Share</div>
+                    </div>
+
+                    <!-- Gasification -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition-all">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="wind"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Gasification</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Thermochemical reaction producing syngas with 1,000-1,200 kcal/Nm³. Offers faster processing (minutes).
+                        </p>
+                        <div class="text-xs font-semibold text-blue-700 bg-blue-50 px-2 py-1 rounded inline-block">High Calorific Gas</div>
+                    </div>
+
+                    <!-- Anaerobic Digestion -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition-all">
+                        <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="droplets"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Anaerobic Digestion</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Biological conversion without oxygen. Produced 38.1 billion m³ of biogas globally in 2020.
+                        </p>
+                        <div class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2 py-1 rounded inline-block">Biogas Focused</div>
+                    </div>
+
+                    <!-- Pyrolysis -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:shadow-xl transition-all">
+                        <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center mb-4">
+                            <i data-lucide="flask-conical"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Pyrolysis/Torrefaction</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Thermal decomposition without oxygen. Produces high energy-density bio-oil, biochar, and torrefied fuel.
+                        </p>
+                        <div class="text-xs font-semibold text-purple-700 bg-purple-50 px-2 py-1 rounded inline-block">Advanced Solids/Oils</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Comparison Matrix -->
+        <section id="matrix" class="py-20 bg-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-4 text-slate-900">Technology Comparison Matrix</h2>
+                    <p class="text-slate-600">Select technologies to compare their specifications side-by-side.</p>
+                </div>
+
+                <!-- Selection Controls -->
+                <div class="flex flex-wrap justify-center gap-4 mb-10">
+                    <button onclick="toggleCompare('combustion')" id="btn-combustion" class="px-6 py-2 rounded-full border-2 border-green-600 bg-green-600 text-white font-medium cursor-pointer transition-all">Combustion</button>
+                    <button onclick="toggleCompare('gasification')" id="btn-gasification" class="px-6 py-2 rounded-full border-2 border-green-600 bg-white text-green-600 font-medium cursor-pointer transition-all">Gasification</button>
+                    <button onclick="toggleCompare('anaerobic')" id="btn-anaerobic" class="px-6 py-2 rounded-full border-2 border-green-600 bg-white text-green-600 font-medium cursor-pointer transition-all">Anaerobic Digestion</button>
+                    <button onclick="toggleCompare('pyrolysis')" id="btn-pyrolysis" class="px-6 py-2 rounded-full border-2 border-green-600 bg-white text-green-600 font-medium cursor-pointer transition-all">Pyrolysis</button>
+                </div>
+
+                <!-- Matrix Table -->
+                <div class="overflow-x-auto">
+                    <table class="w-full bg-white rounded-xl shadow-lg overflow-hidden border-collapse">
+                        <thead>
+                            <tr class="bg-slate-900 text-white">
+                                <th class="p-4 text-left border-r border-slate-700">Metrics</th>
+                                <th id="header-combustion" class="p-4 text-center">Combustion</th>
+                                <th id="header-gasification" class="p-4 text-center hidden-col">Gasification</th>
+                                <th id="header-anaerobic" class="p-4 text-center hidden-col">Anaerobic Digestion</th>
+                                <th id="header-pyrolysis" class="p-4 text-center hidden-col">Pyrolysis</th>
+                            </tr>
+                        </thead>
+                        <tbody id="matrix-body" class="text-slate-700">
+                            <!-- Rows will be populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animated Process Flow Diagrams -->
+        <section id="diagrams" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-4">Interactive Process Flows</h2>
+                    <p class="text-slate-600">Explore the internal mechanisms and click components for detailed specs.</p>
+                </div>
+
+                <!-- Tech Tabs -->
+                <div class="flex justify-center border-b border-slate-200 mb-8">
+                    <button onclick="showFlow('combustion')" class="flow-tab px-8 py-4 font-semibold tech-active" id="tab-combustion">Combustion</button>
+                    <button onclick="showFlow('gasification')" class="flow-tab px-8 py-4 font-semibold" id="tab-gasification">Gasification</button>
+                    <button onclick="showFlow('anaerobic')" class="flow-tab px-8 py-4 font-semibold" id="tab-anaerobic">Anaerobic</button>
+                    <button onclick="showFlow('pyrolysis')" class="flow-tab px-8 py-4 font-semibold" id="tab-pyrolysis">Pyrolysis</button>
+                </div>
+
+                <!-- Diagram Container -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center bg-slate-50 p-8 rounded-3xl border border-slate-200 min-h-[500px]">
+                    <!-- SVG Area -->
+                    <div class="lg:col-span-2 relative flex items-center justify-center" id="svg-canvas">
+                        <!-- SVGs will be injected here -->
+                    </div>
+
+                    <!-- Info Panel -->
+                    <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100">
+                        <div id="detail-card">
+                            <h3 id="detail-title" class="text-2xl font-bold text-slate-800 mb-4">Overview</h3>
+                            <div id="detail-content" class="text-slate-600 space-y-4">
+                                <p>Select a technology above to see the flow. Click on highlighted components in the diagram to learn more about the process stages.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="flex items-center justify-center gap-2 text-white mb-6">
+                <i data-lucide="leaf" class="text-green-500"></i>
+                <span class="text-xl font-bold">BioEnergy Tech</span>
+            </div>
+            <p class="mb-8">Advancing sustainable energy through biomass innovation.</p>
+            <div class="text-xs uppercase tracking-widest">© 2025 Alex Scott. Designed for education purposes.</div>
+        </div>
+    </footer>
+
+    <script>
+        // Data Configuration
+        const techData = {
+            combustion: {
+                name: "Combustion",
+                input: "Dry woody biomass, agricultural residues (moisture < 20%)",
+                time: "Seconds (Instant heat generation)",
+                efficiency: "25-35% (Electrical), 80-90% (CHP)",
+                output: "Steam, Electricity, Direct Heat, Ash",
+                cost: "Low (Established global supply chain)",
+                footprint: "Moderate (Requires filter systems for particulates)",
+                specs: {
+                    feeder: "Automated conveyor systems delivering chipped biomass to the furnace.",
+                    furnace: "Controlled air injection allows complete oxidation at 800-1000°C.",
+                    boiler: "High-pressure tubes where heat energy transforms water into superheated steam.",
+                    turbine: "Expanding steam spins turbine blades, coupled to a generator for electricity."
+                }
+            },
+            gasification: {
+                name: "Gasification",
+                input: "Dry/Semi-dry biomass, municipal solid waste",
+                time: "Minutes (Rapid thermochemical reaction)",
+                efficiency: "35-45% (Integrated Cycle)",
+                output: "Syngas (CO, H2), Biochar",
+                cost: "High (Complex gas cleaning requirements)",
+                footprint: "Moderate (Lower emissions than direct combustion)",
+                specs: {
+                    gasifier: "Biomass reacts with steam/oxygen in a restricted environment.",
+                    cleaner: "Multistage scrubbers remove tars, particulates, and sulfur.",
+                    engine: "Clean syngas is used in internal combustion engines or gas turbines.",
+                    calorific: "Syngas output: 1,000-1,200 kcal/Nm³ calorific value."
+                }
+            },
+            anaerobic: {
+                name: "Anaerobic Digestion",
+                input: "Wet organic waste, manure, food waste",
+                time: "15-30 Days (Biochemical process)",
+                efficiency: "20-30% (Direct Elec), 70%+ (Biogas yield)",
+                output: "Biogas (Methane), Digestate (Fertilizer)",
+                cost: "Moderate",
+                footprint: "Low (Methane capture prevents GHG release)",
+                specs: {
+                    premixer: "Biomass is chopped and mixed with water to form a slurry.",
+                    digester: "Oxygen-free tank where bacteria break down organic matter.",
+                    storage: "Biogas collects at the top, typically 50-70% methane content.",
+                    out: "38.1 billion m³ produced globally in 2020 (1.46 EJ energy)."
+                }
+            },
+            pyrolysis: {
+                name: "Pyrolysis",
+                input: "Dry biomass, forestry waste",
+                time: "Seconds (Fast) to Hours (Slow)",
+                efficiency: "60-80% (Energy recovery in bio-oil)",
+                output: "Bio-oil, Biochar, Non-condensable gas",
+                cost: "High (Emerging technology, high precision)",
+                footprint: "Low (Carbon negative potential with biochar)",
+                specs: {
+                    reactor: "Thermal decomposition at 400-600°C in total absence of oxygen.",
+                    condenser: "Rapid cooling of vapors into liquid bio-oil.",
+                    biochar: "Carbon-rich solid byproduct used for soil enhancement.",
+                    biooil: "Energy-dense liquid suitable for storage and transport."
+                }
+            }
+        };
+
+        let selectedTechs = ['combustion'];
+
+        // Logic: Matrix
+        function toggleCompare(techId) {
+            const btn = document.getElementById(`btn-${techId}`);
+            if (selectedTechs.includes(techId)) {
+                if (selectedTechs.length > 1) {
+                    selectedTechs = selectedTechs.filter(t => t !== techId);
+                    btn.classList.remove('bg-green-600', 'text-white');
+                    btn.classList.add('bg-white', 'text-green-600');
+                }
+            } else {
+                selectedTechs.push(techId);
+                btn.classList.remove('bg-white', 'text-green-600');
+                btn.classList.add('bg-green-600', 'text-white');
+            }
+            renderMatrix();
+        }
+
+        function renderMatrix() {
+            const rows = [
+                { key: 'input', label: 'Input Requirements' },
+                { key: 'time', label: 'Processing Time' },
+                { key: 'efficiency', label: 'Energy Efficiency' },
+                { key: 'output', label: 'Output Products' },
+                { key: 'cost', label: 'Capital Costs' },
+                { key: 'footprint', label: 'Environmental Footprint' }
+            ];
+
+            const headers = ['combustion', 'gasification', 'anaerobic', 'pyrolysis'];
+            headers.forEach(h => {
+                const el = document.getElementById(`header-${h}`);
+                if (selectedTechs.includes(h)) {
+                    el.classList.remove('hidden');
+                } else {
+                    el.classList.add('hidden');
+                }
+            });
+
+            let html = '';
+            rows.forEach(row => {
+                html += `<tr class="border-b border-slate-100 hover:bg-slate-50 transition">
+                    <td class="p-4 font-semibold text-slate-500 bg-slate-50 border-r border-slate-200">${row.label}</td>`;
+                
+                headers.forEach(h => {
+                    const isVisible = selectedTechs.includes(h);
+                    html += `<td class="p-4 text-center text-sm ${isVisible ? '' : 'hidden'}">${techData[h][row.key]}</td>`;
+                });
+                html += `</tr>`;
+            });
+
+            document.getElementById('matrix-body').innerHTML = html;
+        }
+
+        // Logic: Diagrams
+        function showFlow(techId) {
+            // Update tabs
+            document.querySelectorAll('.flow-tab').forEach(t => t.classList.remove('tech-active'));
+            document.getElementById(`tab-${techId}`).classList.add('tech-active');
+
+            // Set detail info
+            const data = techData[techId];
+            document.getElementById('detail-title').innerText = data.name;
+            document.getElementById('detail-content').innerHTML = `
+                <p class="font-medium text-green-700">How it works:</p>
+                <p>${data.specs[Object.keys(data.specs)[0]]}</p>
+                <p class="text-xs text-slate-400 mt-4 italic">Click components in the diagram for specific part details.</p>
+            `;
+
+            renderSVG(techId);
+        }
+
+        function renderSVG(techId) {
+            const canvas = document.getElementById('svg-canvas');
+            let svg = '';
+
+            const colors = {
+                combustion: '#f97316',
+                gasification: '#3b82f6',
+                anaerobic: '#10b981',
+                pyrolysis: '#a855f7'
+            };
+
+            const color = colors[techId];
+
+            if (techId === 'combustion') {
+                svg = `
+                <svg width="100%" height="300" viewBox="0 0 600 300" class="max-w-xl">
+                    <!-- Fuel Feeder -->
+                    <rect x="50" y="200" width="80" height="40" fill="#cbd5e1" class="hotspot" onclick="updateDetail('Feeder System', '${techData.combustion.specs.feeder}')" />
+                    <text x="65" y="225" font-size="12" fill="#475569">FEEDER</text>
+                    
+                    <!-- Furnace -->
+                    <path d="M 180 250 L 260 250 L 260 150 L 220 100 L 180 150 Z" fill="#475569" class="hotspot" onclick="updateDetail('Furnace', '${techData.combustion.specs.furnace}')" />
+                    <circle cx="220" cy="200" r="20" fill="${color}" opacity="0.8">
+                        <animate attributeName="r" values="18;22;18" dur="1s" repeatCount="indefinite" />
+                    </circle>
+
+                    <!-- Boiler -->
+                    <rect x="300" y="80" width="100" height="120" fill="#94a3b8" class="hotspot" onclick="updateDetail('Boiler Unit', '${techData.combustion.specs.boiler}')" />
+                    <text x="325" y="145" font-size="12" fill="white">BOILER</text>
+
+                    <!-- Turbine -->
+                    <circle cx="480" cy="140" r="40" fill="#e2e8f0" stroke="#475569" stroke-width="2" class="hotspot" onclick="updateDetail('Steam Turbine', '${techData.combustion.specs.turbine}')" />
+                    <path d="M 480 110 L 480 170 M 450 140 L 510 140" stroke="#475569">
+                        <animateTransform attributeName="transform" type="rotate" from="0 480 140" to="360 480 140" dur="2s" repeatCount="indefinite" />
+                    </path>
+
+                    <!-- Flow Lines -->
+                    <path d="M 130 220 L 180 220" stroke="${color}" stroke-width="3" fill="none" class="flow-line" />
+                    <path d="M 260 180 L 300 180" stroke="${color}" stroke-width="3" fill="none" class="flow-line" />
+                    <path d="M 400 140 L 440 140" stroke="#38bdf8" stroke-width="4" fill="none" class="flow-line" />
+                </svg>`;
+            } else if (techId === 'gasification') {
+                svg = `
+                <svg width="100%" height="300" viewBox="0 0 600 300" class="max-w-xl">
+                    <!-- Reactor -->
+                    <rect x="100" y="100" width="100" height="150" rx="10" fill="#475569" class="hotspot" onclick="updateDetail('Gasification Reactor', '${techData.gasification.specs.gasifier}')" />
+                    <rect x="120" y="120" width="60" height="110" fill="${color}" opacity="0.3">
+                         <animate attributeName="opacity" values="0.3;0.6;0.3" dur="2s" repeatCount="indefinite" />
+                    </rect>
+
+                    <!-- Syngas Cleaner -->
+                    <path d="M 280 150 L 360 150 L 340 220 L 300 220 Z" fill="#94a3b8" class="hotspot" onclick="updateDetail('Gas Cleaning', '${techData.gasification.specs.cleaner}')" />
+                    <text x="300" y="180" font-size="10" fill="white">CLEANING</text>
+
+                    <!-- Engine -->
+                    <rect x="440" y="140" width="100" height="60" rx="4" fill="#64748b" class="hotspot" onclick="updateDetail('Energy Conversion', '${techData.gasification.specs.engine}')" />
+                    <circle cx="520" cy="170" r="15" fill="#1e293b" />
+
+                    <!-- Flow -->
+                    <path d="M 200 175 L 280 175" stroke="${color}" stroke-width="4" fill="none" class="flow-line" />
+                    <path d="M 360 175 L 440 170" stroke="${color}" stroke-width="4" fill="none" class="flow-line" />
+                </svg>`;
+            } else if (techId === 'anaerobic') {
+                svg = `
+                <svg width="100%" height="300" viewBox="0 0 600 300" class="max-w-xl">
+                    <!-- Premixer -->
+                    <rect x="50" y="180" width="80" height="60" fill="#d1d5db" class="hotspot" onclick="updateDetail('Premixing Unit', '${techData.anaerobic.specs.premixer}')" />
+                    
+                    <!-- Digester -->
+                    <path d="M 180 250 Q 180 100 300 100 Q 420 100 420 250 Z" fill="#475569" class="hotspot" onclick="updateDetail('Digester Tank', '${techData.anaerobic.specs.digester}')" />
+                    <circle cx="300" cy="200" r="40" fill="${color}" opacity="0.2">
+                        <animate attributeName="r" values="35;45;35" dur="4s" repeatCount="indefinite" />
+                    </circle>
+
+                    <!-- Storage -->
+                    <ellipse cx="300" cy="90" rx="80" ry="30" fill="#f8fafc" stroke="#e2e8f0" class="hotspot" onclick="updateDetail('Biogas Storage', '${techData.anaerobic.specs.storage}')" />
+                    <text x="275" y="95" font-size="12" fill="#64748b">CH4</text>
+
+                    <!-- Flow -->
+                    <path d="M 130 210 L 180 210" stroke="#4d7c0f" stroke-width="5" fill="none" class="flow-line" />
+                    <circle cx="300" cy="120" r="5" fill="${color}">
+                        <animate attributeName="cy" values="180;120" dur="3s" repeatCount="indefinite" />
+                        <animate attributeName="opacity" values="1;0" dur="3s" repeatCount="indefinite" />
+                    </circle>
+                </svg>`;
+            } else if (techId === 'pyrolysis') {
+                svg = `
+                <svg width="100%" height="300" viewBox="0 0 600 300" class="max-w-xl">
+                    <!-- Reactor -->
+                    <rect x="100" y="120" width="120" height="120" rx="60" fill="#334155" class="hotspot" onclick="updateDetail('Pyrolysis Reactor', '${techData.pyrolysis.specs.reactor}')" />
+                    <circle cx="160" cy="180" r="30" fill="${color}" opacity="0.4" />
+
+                    <!-- Condenser -->
+                    <rect x="300" y="100" width="60" height="160" fill="#94a3b8" class="hotspot" onclick="updateDetail('Condenser Unit', '${techData.pyrolysis.specs.condenser}')" />
+                    
+                    <!-- Bio-oil Storage -->
+                    <rect x="440" y="200" width="80" height="60" fill="${color}" fill-opacity="0.8" class="hotspot" onclick="updateDetail('Bio-oil Output', '${techData.pyrolysis.specs.biooil}')" />
+                    
+                    <!-- Char collector -->
+                    <path d="M 140 240 L 180 240 L 160 280 Z" fill="#0f172a" class="hotspot" onclick="updateDetail('Biochar Collector', '${techData.pyrolysis.specs.biochar}')" />
+
+                    <!-- Flow -->
+                    <path d="M 220 180 L 300 180" stroke="${color}" stroke-dasharray="2" stroke-width="3" fill="none" class="flow-line" />
+                    <path d="M 360 230 L 440 230" stroke="${color}" stroke-width="4" fill="none" class="flow-line" />
+                </svg>`;
+            }
+
+            canvas.innerHTML = svg;
+        }
+
+        function updateDetail(title, content) {
+            document.getElementById('detail-title').innerText = title;
+            document.getElementById('detail-content').innerHTML = `<p>${content}</p>`;
+        }
+
+        // Initialize
+        window.onload = () => {
+            lucide.createIcons();
+            renderMatrix();
+            showFlow('combustion');
+        };
+    </script>
+</body>
+</html>
